@@ -93,3 +93,36 @@
 # salary = int(input("Maoshingizni kiriting: "))
 # net = salary * (1-0.12)
 # print(f"Netto maoshi: {net}")
+
+# # 6-masala
+# amount = int(input("Hisob kitob narxi :"))
+# days = int(input("Har kechikkan kun uchun 0.1% jarima: "))
+# penalty = amount * 0.001 * days
+# total = amount + penalty
+# print(f"Jami to'lov: {total}")
+
+##7-Masala:
+# price = int(input("Mahsulot narxi: "))
+# discount = int(input("Chegirma(%) kiriting:"))
+# paid = price * (1 - discount / 100)
+# print(f"To'lanadigan summa:{paid}")
+
+##8-Masala:
+# P = int(input("Asos kiriting:"))
+# r = int(input("Foiz stavkasi: "))
+# t = int(input("Yillar: "))
+# tinterest = P * r / 100 * t
+# print(f"Jami summa : {tinterest}")
+
+##9-Masala:
+# base_qty = int(input("Asosiy miqdor grammda: "))
+# people = int(input("Kishilar soni: "))
+# per_person = base_qty / 4
+# needed = per_person * people
+# print(f"Asosiy miqdor grammda: {base_qty} ga teng ,Kishilar soni: {needed} ga teng")
+
+##10-Masala:
+# bill = int(input("Hisob kitob summasi :"))
+# tip = bill * 0.10
+# total = bill + tip
+# print(f"Tip : {tip}, Jami to'lov: {total}")
